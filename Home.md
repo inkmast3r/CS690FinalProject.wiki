@@ -24,3 +24,6 @@ Evening
 
 As Daniel windsdown forthe day, he thinks about how much he relies on his car but feels unprepared when it comes to maintenance and expenses. “If I had a tool to log fuel usage, track service dates, and remind me about maintenance, I’d feel more in control,” he resolves.
 
+
+# Business Requirement
+

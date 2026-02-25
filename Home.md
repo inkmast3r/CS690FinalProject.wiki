@@ -32,17 +32,28 @@ Menu
 Add Fuel Log
 
 View Fuel Summary
+
 Add Maintenance Record
+
 Check Maintenance Reminders
+
 Log Car Issue
+
 View Logged Issues
+
 Set Insurance Info
+
 Check Insurance Status
+
 
 # Use Cases
 
 Data Handling
+
 Fuel Tracking
+
 Maintenance Tracking
+
 Issue Logging
+
 Insurance Tracking

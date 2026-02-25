@@ -2,12 +2,12 @@
 
 Morning
 
-Daniel gets into his car andnoticesthe fuel gauge is low. “Didn’t I just fill up last week?”hewonders. Hecan’tremember how much he spent or how long his last tank lasted. “It would be nice to track my fuel costs,” he thinks.
+Daniel gets into his car and notices the fuel gauge is low. “Didn’t I just fill up last week?”he wonders. He can’t remember how much he spent or how long his last tank lasted. “It would be nice to track my fuel costs,” he thinks.
 
 
 Late Morning
 
-While driving to work, Daniel hears a strange noise from the engine. “When was the last time I got an oil change?”heasks himself. He flips through old receipts in the glovebox butcan’tfind the answer.
+While driving to work, Daniel hears a strange noise from the engine. “When was the last time I got an oil change?”he asks himself. He flips through old receipts in the glovebox but can’t find the answer.
 
 
 Lunch
@@ -22,28 +22,31 @@ Later in the day, Daniel receives a notification from his insurance company abou
 
 Evening
 
-As Daniel windsdown forthe day, he thinks about how much he relies on his car but feels unprepared when it comes to maintenance and expenses. “If I had a tool to log fuel usage, track service dates, and remind me about maintenance, I’d feel more in control,” he resolves.
+As Daniel winds down for the day, he thinks about how much he relies on his car but feels unprepared when it comes to maintenance and expenses. “If I had a tool to log fuel usage, track service dates, and remind me about maintenance, I’d feel more in control,” he resolves.
 
 
-# Business Requirement
+# Business Requirements
 
-Menu
+#1: Fuel Expense Visibility - High
 
-Add Fuel Log
+Users will have the ability to track their fuel purchases, costs, and fuel consumption through the system. This tracking will help the user understand their total vehicle operating expense.
 
-View Fuel Summary
+#2: Preventive Maintenance Management - High
 
-Add Maintenance Record
+Users will log preventative maintenance services through the system and be notified about services that need to be performed in a timely manner to prevent the cost of overdue services or repairs.
 
-Check Maintenance Reminders
+#3: Documentation of Vehicle Issues - Medium
 
-Log Car Issue
+Users will be able to log vehicle issues and view them again when either repairing the vehicle or diagnosing a problem.
 
-View Logged Issues
+#4: Insurance and Renewal Awareness - High
 
-Set Insurance Info
+The system will store the user's insurance information and provide reminders prior to either renewing the insurance or prior to the insurance expiring.
 
-Check Insurance Status
+#5: Data Persistence and Accessibility - High
+
+The system will persistently and securely store vehicle information, and will allow the user to access the information across different sessions.
+
 
 
 # Use Cases

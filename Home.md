@@ -47,23 +47,40 @@ As Daniel winds down for the day, he thinks about how much he relies on his car 
 # Use Cases
 
 UC1: Add Fuel Log & View Fuel Summary
-* FR-1: The user can enter a fuel log (date, number of gallons, cost, and the mileage when they made the purchase).
+* FR-1 (high): The user can enter a fuel log (date, number of gallons, cost, and the mileage when they made the purchase).
 
-* FR-2: The fuel log will be stored in a JSON file on the device.
+* FR-2 (high): The fuel log will be stored in a JSON file on the device.
 
-* FR-3: The total price of fuel that was purchased will be calculated.
+* FR-3 (high): The total price of fuel that was purchased will be calculated.
 
-* FR-4: The total number of gallons of fuel used will be calculated.
+* FR-4 (high): The total number of gallons of fuel used will be calculated.
 
-* FR-5: The estimated number of miles per gallon (MPG) will be calculated.
+* FR-5 (high): The estimated number of miles per gallon (MPG) will be calculated.
 
-* FR-6: The user will be prompted to enter this information if they are entering a non-numeric value.
+* FR-6 (medium): The user will be prompted to enter this information if they are entering a non-numeric value.
 
-* NFR-1 (Major): Fuel summary computation will occur no later than 2 seconds after completion.
+* NFR-1 (high): Fuel summary computation will occur no later than 2 seconds after completion.
 
-* NFR-2 (Major): System must reliably store data across multiple sessions.
+* NFR-2 (high): System must reliably store data across multiple sessions.
 
-* NFR-3 (Minor): If invalid input is provided to the system, that input will not produce a corrupt record in the system.
+* NFR-3 (medium): If invalid input is provided to the system, that input will not produce a corrupt record in the system.
 
-* NFR-4 (Minimal): Console prompts will be clear to help the user understand how to perform actions with the system.
+* NFR-4 (low): Console prompts will be clear to help the user understand how to perform actions with the system.
+***
+UC2: Add Maintenance Record & Check Reminders
+* FE-7 (high): User shall be able to enter service type, date, mileage and interval.
+
+* FE-8 (high): System shall calculate next due mileage.
+
+* FE-9 (high): User should be alerted when current mileage reaches or exceeds next due mileage.
+
+* FE-10 (medium): User to be alerted when entering service interval of 500 miles or less.
+
+* FE-11 (medium): System will allow for storing multiple maintenance records.
+
+* NF-5 (high): The notification logic shall keep an accuracy of +/- 1 mile.
+
+* NF-6 (medium): The system will allow for simple data entry using the menus.
+
+* NF-7 (medium): The maintenance checks on the system will execute within 2 seconds.
 ***

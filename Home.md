@@ -47,3 +47,15 @@ As Daniel winds down for the day, he thinks about how much he relies on his car 
 # Use Cases
 
 UC1: Add Fuel Log & View Fuel Summary
+* FR-1: The user can enter a fuel log (date, number of gallons, cost, and the mileage when they made the purchase).
+
+* FR-2: The fuel log will be stored in a JSON file on the device.
+
+* FR-3: The total price of fuel that was purchased will be calculated.
+
+* FR-4: The total number of gallons of fuel used will be calculated.
+
+* FR-5: The estimated number of miles per gallon (MPG) will be calculated.
+
+* FR-6: The user will be prompted to enter this information if they are entering a non-numeric value.
+***

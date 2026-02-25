@@ -47,40 +47,67 @@ As Daniel winds down for the day, he thinks about how much he relies on his car 
 # Use Cases
 
 UC1: Add Fuel Log & View Fuel Summary
-* FR-1 (high): The user can enter a fuel log (date, number of gallons, cost, and the mileage when they made the purchase).
+* FR1 (high): The user can enter a fuel log (date, number of gallons, cost, and the mileage when they made the purchase).
 
-* FR-2 (high): The fuel log will be stored in a JSON file on the device.
+* FR2 (high): The fuel log will be stored in a JSON file on the device.
 
-* FR-3 (high): The total price of fuel that was purchased will be calculated.
+* FR3 (high): The total price of fuel that was purchased will be calculated.
 
-* FR-4 (high): The total number of gallons of fuel used will be calculated.
+* FR4 (high): The total number of gallons of fuel used will be calculated.
 
-* FR-5 (high): The estimated number of miles per gallon (MPG) will be calculated.
+* FR5 (high): The estimated number of miles per gallon (MPG) will be calculated.
 
-* FR-6 (medium): The user will be prompted to enter this information if they are entering a non-numeric value.
+* FR6 (medium): The user will be prompted to enter this information if they are entering a non-numeric value.
 
-* NFR-1 (high): Fuel summary computation will occur no later than 2 seconds after completion.
+* NFR1 (high): Fuel summary computation will occur no later than 2 seconds after completion.
 
-* NFR-2 (high): System must reliably store data across multiple sessions.
+* NFR2 (high): System must reliably store data across multiple sessions.
 
-* NFR-3 (medium): If invalid input is provided to the system, that input will not produce a corrupt record in the system.
+* NFR3 (medium): If invalid input is provided to the system, that input will not produce a corrupt record in the system.
 
-* NFR-4 (low): Console prompts will be clear to help the user understand how to perform actions with the system.
+* NFR4 (low): Console prompts will be clear to help the user understand how to perform actions with the system.
 ***
 UC2: Add Maintenance Record & Check Reminders
-* FE-7 (high): User shall be able to enter service type, date, mileage and interval.
+* FE7 (high): User shall be able to enter service type, date, mileage and interval.
 
-* FE-8 (high): System shall calculate next due mileage.
+* FE8 (high): System shall calculate next due mileage.
 
-* FE-9 (high): User should be alerted when current mileage reaches or exceeds next due mileage.
+* FE9 (high): User should be alerted when current mileage reaches or exceeds next due mileage.
 
-* FE-10 (medium): User to be alerted when entering service interval of 500 miles or less.
+* FE10 (medium): User to be alerted when entering service interval of 500 miles or less.
 
-* FE-11 (medium): System will allow for storing multiple maintenance records.
+* FE11 (medium): System will allow for storing multiple maintenance records.
 
-* NF-5 (high): The notification logic shall keep an accuracy of +/- 1 mile.
+* NF5 (high): The notification logic shall keep an accuracy of +/- 1 mile.
 
-* NF-6 (medium): The system will allow for simple data entry using the menus.
+* NF6 (medium): The system will allow for simple data entry using the menus.
 
-* NF-7 (medium): The maintenance checks on the system will execute within 2 seconds.
+* NF7 (medium): The maintenance checks on the system will execute within 2 seconds.
 ***
+UC3: Log and View Vehicle Issues
+* FR12 (medium): The system will provide an interface for the user to enter a textual description of the issue that has been reported.
+
+* FR13 (medium): The system will record automatically the present date as entered by the user.
+
+* FR14 (medium) The system will show a list of all the logged issues on the user's screen.
+
+* NFR8 (medium): Unless users manually delete them, issue logs must be retained by the system indefinitely.
+
+* NFR9 (low): Issues should be displayed in chronological order.
+***
+UC4: Set and Check Insurance Information
+FR15 (high): The System Needs to Allow for the Entry of an Insurance Provider
+
+FR16 (high): The System Needs to Allow for the Entry of a Renewal Date
+
+FR17 (high): The System Needs to Calculate the Number of Days Until a Renewal Date
+
+FR18 (high): The System Must Alert Users Whenever Their Insurance Had a Renewal Date That Has Passed
+
+FR19 (high): The System Will Notify Users When Their Insurance is Up For Renewal With 30 Days Remaining.
+
+NFR10 (high): Information surrounding date calculations must be calculated exactly according to the actual date of the system.
+
+NFR11 (medium): The system must securely store insurance information represented in the JSON structure.
+
+NFR12 (low): The system shall complete the execution of the check of the renewal status within two seconds.

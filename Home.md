@@ -96,18 +96,18 @@ UC3: Log and View Vehicle Issues
 * NFR9 (low): Issues should be displayed in chronological order.
 ***
 UC4: Set and Check Insurance Information
-FR15 (high): The System Needs to Allow for the Entry of an Insurance Provider
+* FR15 (high): The System Needs to Allow for the Entry of an Insurance Provider
 
-FR16 (high): The System Needs to Allow for the Entry of a Renewal Date
+* FR16 (high): The System Needs to Allow for the Entry of a Renewal Date
 
-FR17 (high): The System Needs to Calculate the Number of Days Until a Renewal Date
+* FR17 (high): The System Needs to Calculate the Number of Days Until a Renewal Date
 
-FR18 (high): The System Must Alert Users Whenever Their Insurance Had a Renewal Date That Has Passed
+* FR18 (high): The System Must Alert Users Whenever Their Insurance Had a Renewal Date That Has Passed
 
-FR19 (high): The System Will Notify Users When Their Insurance is Up For Renewal With 30 Days Remaining.
+* FR19 (high): The System Will Notify Users When Their Insurance is Up For Renewal With 30 Days Remaining.
 
-NFR10 (high): Information surrounding date calculations must be calculated exactly according to the actual date of the system.
+* NFR10 (high): Information surrounding date calculations must be calculated exactly according to the actual date of the system.
 
-NFR11 (medium): The system must securely store insurance information represented in the JSON structure.
+* NFR11 (medium): The system must securely store insurance information represented in the JSON structure.
 
-NFR12 (low): The system shall complete the execution of the check of the renewal status within two seconds.
+* NFR12 (low): The system shall complete the execution of the check of the renewal status within two seconds.

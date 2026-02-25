@@ -59,3 +59,11 @@ UC1: Add Fuel Log & View Fuel Summary
 
 * FR-6: The user will be prompted to enter this information if they are entering a non-numeric value.
 ***
+
+* NFR-1 (Major): Fuel summary computation will occur no later than 2 seconds after completion.
+
+* NFR-2 (Major): System must reliably store data across multiple sessions.
+
+* NFR-3 (Minor): If invalid input is provided to the system, that input will not produce a corrupt record in the system.
+
+* NFR-4 (Minimal): Console prompts will be clear to help the user understand how to perform actions with the system.

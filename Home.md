@@ -28,7 +28,9 @@ As Daniel windsdown forthe day, he thinks about how much he relies on his car bu
 # Business Requirement
 
 Menu
+
 Add Fuel Log
+
 View Fuel Summary
 Add Maintenance Record
 Check Maintenance Reminders

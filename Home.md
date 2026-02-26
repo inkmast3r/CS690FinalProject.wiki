@@ -47,24 +47,25 @@ As Daniel winds down for the day, he thinks about how much he relies on his car 
 # Use Cases
 
 UC1: Add Fuel Log & View Fuel Summary
+Fuel Log Entry
 * FR1 (high): The user can enter a fuel log (date, number of gallons, cost, and the mileage when they made the purchase).
-
+Persistent Fuel Storage
 * FR2 (high): The fuel log will be stored in a JSON file on the device.
-
+Total Fuel Cost Calculation
 * FR3 (high): The total price of fuel that was purchased will be calculated.
-
+Total Gallons Calculation
 * FR4 (high): The total number of gallons of fuel used will be calculated.
-
+MPG Calculation
 * FR5 (high): The estimated number of miles per gallon (MPG) will be calculated.
-
+Fuel Input Validation
 * FR6 (medium): The user will be prompted to enter this information if they are entering a non-numeric value.
-
+Fast Fuel Summary Response
 * NFR1 (high): Fuel summary computation will occur no later than 2 seconds after completion.
-
+Reliable Data Persistence
 * NFR2 (high): System must reliably store data across multiple sessions.
-
+Input Error Handling
 * NFR3 (medium): If invalid input is provided to the system, that input will not produce a corrupt record in the system.
-
+Clear Console Prompts
 * NFR4 (low): Console prompts will be clear to help the user understand how to perform actions with the system.
 ***
 UC2: Add Maintenance Record & Check Reminders

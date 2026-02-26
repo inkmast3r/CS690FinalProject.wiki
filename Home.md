@@ -47,68 +47,68 @@ As Daniel winds down for the day, he thinks about how much he relies on his car 
 # Use Cases
 
 UC1: Add Fuel Log & View Fuel Summary
-Fuel Log Entry
-* FR1 (high): The user can enter a fuel log (date, number of gallons, cost, and the mileage when they made the purchase).
-Persistent Fuel Storage
-* FR2 (high): The fuel log will be stored in a JSON file on the device.
-Total Fuel Cost Calculation
-* FR3 (high): The total price of fuel that was purchased will be calculated.
-Total Gallons Calculation
-* FR4 (high): The total number of gallons of fuel used will be calculated.
-MPG Calculation
-* FR5 (high): The estimated number of miles per gallon (MPG) will be calculated.
-Fuel Input Validation
-* FR6 (medium): The user will be prompted to enter this information if they are entering a non-numeric value.
-Fast Fuel Summary Response
-* NFR1 (high): Fuel summary computation will occur no later than 2 seconds after completion.
-Reliable Data Persistence
-* NFR2 (high): System must reliably store data across multiple sessions.
-Input Error Handling
-* NFR3 (medium): If invalid input is provided to the system, that input will not produce a corrupt record in the system.
-Clear Console Prompts
-* NFR4 (low): Console prompts will be clear to help the user understand how to perform actions with the system.
+* FR1: Fuel Log Entry
+
+* FR2: Persistent Fuel Storage
+
+* FR3: Total Fuel Cost Calculation
+
+* FR4: Total Gallons Calculation
+
+* FR5: MPG Calculation
+
+* FR6: Fuel Input Validation
+
+* NFR1: Fast Fuel Summary Response
+
+* NFR2: Reliable Data Persistence
+
+* NFR3: Input Error Handling
+
+* NFR4: Clear Console Prompts
 ***
 UC2: Add Maintenance Record & Check Reminders
-* FE7 (high): User shall be able to enter service type, date, mileage and interval.
 
-* FE8 (high): System shall calculate next due mileage.
+* FE7: Maintenance Record Entry
 
-* FE9 (high): User should be alerted when current mileage reaches or exceeds next due mileage.
+* FE8: Next Due Mileage Calculation
 
-* FE10 (medium): User to be alerted when entering service interval of 500 miles or less.
+* FE9: Overdue Maintenance Alert
 
-* FE11 (medium): System will allow for storing multiple maintenance records.
+* FE10: Due Soon Maintenance Alert
 
-* NF5 (high): The notification logic shall keep an accuracy of +/- 1 mile.
+* FE11: Multiple Maintenance Records
 
-* NF6 (medium): The system will allow for simple data entry using the menus.
+* NF5: Accurate Mileage Logic
 
-* NF7 (medium): The maintenance checks on the system will execute within 2 seconds.
+* NF6: Easy Maintenance Input
+
+* NF7: Fast Reminder Check
 ***
 UC3: Log and View Vehicle Issues
-* FR12 (medium): The system will provide an interface for the user to enter a textual description of the issue that has been reported.
+* FR12: Issue Logging
 
-* FR13 (medium): The system will record automatically the present date as entered by the user.
+* FR13: Automatic Issue Date
 
-* FR14 (medium) The system will show a list of all the logged issues on the user's screen.
+* FR14: Issue Viewing
 
-* NFR8 (medium): Unless users manually delete them, issue logs must be retained by the system indefinitely.
+* NFR8: Issue Data Retention
 
-* NFR9 (low): Issues should be displayed in chronological order.
+* NFR9: Chronological Issue Display
 ***
 UC4: Set and Check Insurance Information
-* FR15 (high): The System Needs to Allow for the Entry of an Insurance Provider
+* FR15: Insurance Provider Entry
 
-* FR16 (high): The System Needs to Allow for the Entry of a Renewal Date
+* FR16: Insurance Renewal Date Entry
 
-* FR17 (high): The System Needs to Calculate the Number of Days Until a Renewal Date
+* FR17: Renewal Date Calculation
 
-* FR18 (high): The System Must Alert Users Whenever Their Insurance Had a Renewal Date That Has Passed
+* FR18: Overdue Insurance Alert
 
-* FR19 (high): The System Will Notify Users When Their Insurance is Up For Renewal With 30 Days Remaining.
+* FR19: Upcoming Renewal Alert
 
-* NFR10 (high): Information surrounding date calculations must be calculated exactly according to the actual date of the system.
+* NFR10: Accurate Date Calculation
 
-* NFR11 (medium): The system must securely store insurance information represented in the JSON structure.
+* NFR11: Secure Insurance Storage
 
-* NFR12 (low): The system shall complete the execution of the check of the renewal status within two seconds.
+* NFR12: Fast Insurance Status Check

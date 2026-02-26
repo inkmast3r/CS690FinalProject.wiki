@@ -25,24 +25,9 @@ Evening
 As Daniel winds down for the day, he thinks about how much he relies on his car but feels unprepared when it comes to maintenance and expenses. “If I had a tool to log fuel usage, track service dates, and remind me about maintenance, I’d feel more in control,” he resolves.
 
 
-# Business Requirements
+# Business Requirement
 
-1: Fuel Expense Visibility
-* Users will have the ability to track their fuel purchases, costs, and fuel consumption through the system. This tracking will help the user understand their total vehicle operating expense.
-
-2: Preventive Maintenance Management
-* Users will log preventative maintenance services through the system and be notified about services that need to be performed in a timely manner to prevent the cost of overdue services or repairs.
-
-3: Documentation of Vehicle Issues
-* Users will be able to log vehicle issues and view them again when either repairing the vehicle or diagnosing a problem.
-
-4: Insurance and Renewal Awareness
-* The system will store the user's insurance information and provide reminders prior to either renewing the insurance or prior to the insurance expiring.
-
-5: Data Persistence and Accessibility
-* The system will persistently and securely store vehicle information, and will allow the user to access the information across different sessions.
-
-
+The Car Care Tracker application will allow users to consolidate their information on the various components of owning a vehicle into one centralized location. The application includes features that enable users to monitor fuel consumption, track maintenance services, identify problems with their vehicles, and find out when their vehicle insurance needs to be renewed. Timely reminders, organized record management, and all data securely stored will allow users to decrease their likelihood of experiencing unexpected expenses, falling behind on service schedules, and being prepared to renew their vehicle insurance. Additionally, users will have access to all of their vehicle's data regardless of whether they've been in the application previously, so that they can reference this data when they need to.
 
 # Use Cases
 

@@ -27,19 +27,19 @@ As Daniel winds down for the day, he thinks about how much he relies on his car 
 
 # Business Requirements
 
-1: Fuel Expense Visibility - High
+1: Fuel Expense Visibility
 * Users will have the ability to track their fuel purchases, costs, and fuel consumption through the system. This tracking will help the user understand their total vehicle operating expense.
 
-2: Preventive Maintenance Management - High
+2: Preventive Maintenance Management
 * Users will log preventative maintenance services through the system and be notified about services that need to be performed in a timely manner to prevent the cost of overdue services or repairs.
 
-3: Documentation of Vehicle Issues - Medium
+3: Documentation of Vehicle Issues
 * Users will be able to log vehicle issues and view them again when either repairing the vehicle or diagnosing a problem.
 
-4: Insurance and Renewal Awareness - High
+4: Insurance and Renewal Awareness
 * The system will store the user's insurance information and provide reminders prior to either renewing the insurance or prior to the insurance expiring.
 
-5: Data Persistence and Accessibility - High
+5: Data Persistence and Accessibility
 * The system will persistently and securely store vehicle information, and will allow the user to access the information across different sessions.
 
 

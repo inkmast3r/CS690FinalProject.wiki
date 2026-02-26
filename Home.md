@@ -202,3 +202,5 @@ UC5: Navigation and Record Management
 * Network Access Limitations: The system needs to work without the availability of the Internet connection.
 
 * Resources Limitation: The application must work efficiently on typical home computers or PC-type machines without requiring any high-level hardware requirements.
+
+# Prototype

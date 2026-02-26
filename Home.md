@@ -204,3 +204,4 @@ UC5: Navigation and Record Management
 * Resources Limitation: The application must work efficiently on typical home computers or PC-type machines without requiring any high-level hardware requirements.
 
 # Prototype
+[Navigate to Prototype](https://github.com/inkmast3r/CS690M8/wiki/Prototype)

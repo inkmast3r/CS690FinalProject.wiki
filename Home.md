@@ -32,7 +32,8 @@ The Car Care Tracker application will allow users to consolidate their informati
 # Use Cases
 
 UC1: Add Fuel Log & View Fuel Summary
-* FR1: [Fuel Log Entry](https://github.com/inkmast3r/CS690M8/issues/1) | Priority: High
+* FR1: [Fuel Log Entry](https://github.com/inkmast3r/CS690M8/issues/1)
+  * Priority: High
   * Reason: 
 
 * FR2: [Persistent Fuel Storage](https://github.com/inkmast3r/CS690M8/issues/2) | Priority: High

@@ -47,7 +47,7 @@ As Daniel winds down for the day, he thinks about how much he relies on his car 
 # Use Cases
 
 UC1: Add Fuel Log & View Fuel Summary
-* FR1: [[text](url)](https://github.com/inkmast3r/CS690M8/issues/1)
+* FR1: [Fuel Log Entry](https://github.com/inkmast3r/CS690M8/issues/1)
 
 * FR2: Persistent Fuel Storage
 

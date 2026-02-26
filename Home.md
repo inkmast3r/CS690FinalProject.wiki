@@ -49,66 +49,66 @@ As Daniel winds down for the day, he thinks about how much he relies on his car 
 UC1: Add Fuel Log & View Fuel Summary
 * FR1: [Fuel Log Entry](https://github.com/inkmast3r/CS690M8/issues/1)
 
-* FR2: Persistent Fuel Storage
+* FR2: [Persistent Fuel Storage](https://github.com/inkmast3r/CS690M8/issues/2)
 
-* FR3: Total Fuel Cost Calculation
+* FR3: [Total Fuel Cost Calculation](https://github.com/inkmast3r/CS690M8/issues/3)
 
-* FR4: Total Gallons Calculation
+* FR4: [Total Gallons Calculation](https://github.com/inkmast3r/CS690M8/issues/4)
 
-* FR5: MPG Calculation
+* FR5: [MPG Calculation](https://github.com/inkmast3r/CS690M8/issues/5)
 
-* FR6: Fuel Input Validation
+* FR6: [Fuel Input Validation](https://github.com/inkmast3r/CS690M8/issues/6)
 
-* NFR1: Fast Fuel Summary Response
+* NFR1: [Fast Fuel Summary Response](https://github.com/inkmast3r/CS690M8/issues/7)
 
-* NFR2: Reliable Data Persistence
+* NFR2: [Reliable Data Persistence](https://github.com/inkmast3r/CS690M8/issues/8)
 
-* NFR3: Input Error Handling
+* NFR3: [Input Error Handling](https://github.com/inkmast3r/CS690M8/issues/9)
 
-* NFR4: Clear Console Prompts
+* NFR4: [Clear Console Prompts](https://github.com/inkmast3r/CS690M8/issues/10)
 ***
 UC2: Add Maintenance Record & Check Reminders
 
-* FE7: Maintenance Record Entry
+* FE7: [Maintenance Record Entry](https://github.com/inkmast3r/CS690M8/issues/11)
 
-* FE8: Next Due Mileage Calculation
+* FE8: [Next Due Mileage Calculation](https://github.com/inkmast3r/CS690M8/issues/12)
 
-* FE9: Overdue Maintenance Alert
+* FE9: [Overdue Maintenance Alert](https://github.com/inkmast3r/CS690M8/issues/13)
 
-* FE10: Due Soon Maintenance Alert
+* FE10: [Due Soon Maintenance Alert](https://github.com/inkmast3r/CS690M8/issues/14)
 
-* FE11: Multiple Maintenance Records
+* FE11: [Multiple Maintenance Records](https://github.com/inkmast3r/CS690M8/issues/15)
 
-* NF5: Accurate Mileage Logic
+* NF5: [Accurate Mileage Logic](https://github.com/inkmast3r/CS690M8/issues/16)
 
-* NF6: Easy Maintenance Input
+* NF6: [Easy Maintenance Input](https://github.com/inkmast3r/CS690M8/issues/17)
 
-* NF7: Fast Reminder Check
+* NF7: [Fast Reminder Check](https://github.com/inkmast3r/CS690M8/issues/18)
 ***
 UC3: Log and View Vehicle Issues
-* FR12: Issue Logging
+* FR12: [Issue Logging](https://github.com/inkmast3r/CS690M8/issues/19)
 
-* FR13: Automatic Issue Date
+* FR13: [Automatic Issue Date](https://github.com/inkmast3r/CS690M8/issues/20)
 
-* FR14: Issue Viewing
+* FR14: [Issue Viewing](https://github.com/inkmast3r/CS690M8/issues/21)
 
-* NFR8: Issue Data Retention
+* NFR8: [Issue Data Retention](https://github.com/inkmast3r/CS690M8/issues/22)
 
-* NFR9: Chronological Issue Display
+* NFR9: [Chronological Issue Display](https://github.com/inkmast3r/CS690M8/issues/23)
 ***
 UC4: Set and Check Insurance Information
-* FR15: Insurance Provider Entry
+* FR15: [Insurance Provider Entry](https://github.com/inkmast3r/CS690M8/issues/24)
 
-* FR16: Insurance Renewal Date Entry
+* FR16: [Insurance Renewal Date Entry](https://github.com/inkmast3r/CS690M8/issues/25)
 
-* FR17: Renewal Date Calculation
+* FR17: [Renewal Date Calculation](https://github.com/inkmast3r/CS690M8/issues/26)
 
-* FR18: Overdue Insurance Alert
+* FR18: [Overdue Insurance Alert](https://github.com/inkmast3r/CS690M8/issues/27)
 
-* FR19: Upcoming Renewal Alert
+* FR19: [Upcoming Renewal Alert](https://github.com/inkmast3r/CS690M8/issues/28)
 
-* NFR10: Accurate Date Calculation
+* NFR10: [Accurate Date Calculation](https://github.com/inkmast3r/CS690M8/issues/29)
 
-* NFR11: Secure Insurance Storage
+* NFR11: [Secure Insurance Storage](https://github.com/inkmast3r/CS690M8/issues/30)
 
-* NFR12: Fast Insurance Status Check
+* NFR12: [Fast Insurance Status Check](https://github.com/inkmast3r/CS690M8/issues/31)

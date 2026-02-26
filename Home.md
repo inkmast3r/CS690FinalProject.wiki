@@ -193,6 +193,10 @@ UC5: Navigation and Record Management
   * Reason: Enhances displeasing visual effect, but do not affect the core functionality of the system
 
 # Constraints
+* The UI will be console-based.
+
+* Uses dotnet latest version (10 currently)
+
 * Technological Limitation: The system will have to be constructed using Python version 3.x and will operate in a console application environment.
 
 * Data Storage Limitation: The system will need to keep file-based data locally in a JSON file and not in any online database or cloud.

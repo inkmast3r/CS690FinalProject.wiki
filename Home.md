@@ -79,11 +79,11 @@ UC2: Add Maintenance Record & Check Reminders
 
 * FE11: [Multiple Maintenance Records](https://github.com/inkmast3r/CS690M8/issues/15)
 
-* NF5: [Accurate Mileage Logic](https://github.com/inkmast3r/CS690M8/issues/16)
+* NFR5: [Accurate Mileage Logic](https://github.com/inkmast3r/CS690M8/issues/16)
 
-* NF6: [Easy Maintenance Input](https://github.com/inkmast3r/CS690M8/issues/17)
+* NFR6: [Easy Maintenance Input](https://github.com/inkmast3r/CS690M8/issues/17)
 
-* NF7: [Fast Reminder Check](https://github.com/inkmast3r/CS690M8/issues/18)
+* NFR7: [Fast Reminder Check](https://github.com/inkmast3r/CS690M8/issues/18)
 ***
 UC3: Log and View Vehicle Issues
 * FR12: [Issue Logging](https://github.com/inkmast3r/CS690M8/issues/19)
@@ -112,3 +112,20 @@ UC4: Set and Check Insurance Information
 * NFR11: [Secure Insurance Storage](https://github.com/inkmast3r/CS690M8/issues/30)
 
 * NFR12: [Fast Insurance Status Check](https://github.com/inkmast3r/CS690M8/issues/31)
+***
+UC5: Navigation and Record Management
+* FR20: The system shall provide a menu of options that permit the user to select a number.[Menu Navigation](url)
+
+* FR21: The system shall deliver the users choice to its respective function.[Execute Selected Action](url)
+
+* FR22: The system shall let the user change or remove already existing records.[Edit/Delete Records](url)
+
+* FR23: The system shall ensure that all data is saved prior to exiting the application.[Save & Exit](url)
+
+* NFR13: Menu actions must happen within 1 second after pressing the button or using a mouse.[Responsive Interface](url)
+
+* NFR14: Changes made to records (Deleting or Changing) must not cause any data corruption in the database. [Data Integrity](url)
+
+* NFR15: The system must not crash from invalid inputs. [Error Handling](url)
+
+* NFR16: All menus; records and displays must be clearly legible including font sizes and contrast ratios. [Usable Display](url)

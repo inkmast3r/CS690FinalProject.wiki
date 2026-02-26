@@ -114,18 +114,18 @@ UC4: Set and Check Insurance Information
 * NFR12: [Fast Insurance Status Check](https://github.com/inkmast3r/CS690M8/issues/31)
 ***
 UC5: Navigation and Record Management
-* FR20: The system shall provide a menu of options that permit the user to select a number.[Menu Navigation](url)
+* FR20: [Menu Navigation](https://github.com/inkmast3r/CS690M8/issues/32)
 
-* FR21: The system shall deliver the users choice to its respective function.[Execute Selected Action](url)
+* FR21: [Execute Selected Action](https://github.com/inkmast3r/CS690M8/issues/33)
 
-* FR22: The system shall let the user change or remove already existing records.[Edit/Delete Records](url)
+* FR22: [Edit/Delete Records](https://github.com/inkmast3r/CS690M8/issues/34)
 
-* FR23: The system shall ensure that all data is saved prior to exiting the application.[Save & Exit](url)
+* FR23: [Save & Exit](https://github.com/inkmast3r/CS690M8/issues/35)
 
-* NFR13: Menu actions must happen within 1 second after pressing the button or using a mouse.[Responsive Interface](url)
+* NFR13: [Responsive Interface](https://github.com/inkmast3r/CS690M8/issues/36)
 
-* NFR14: Changes made to records (Deleting or Changing) must not cause any data corruption in the database. [Data Integrity](url)
+* NFR14: [Data Integrity](https://github.com/inkmast3r/CS690M8/issues/37)
 
-* NFR15: The system must not crash from invalid inputs. [Error Handling](url)
+* NFR15: [Error Handling](https://github.com/inkmast3r/CS690M8/issues/38)
 
-* NFR16: All menus; records and displays must be clearly legible including font sizes and contrast ratios. [Usable Display](url)
+* NFR16: [Usable Display](https://github.com/inkmast3r/CS690M8/issues/39)

@@ -33,122 +33,163 @@ The Car Care Tracker application will allow users to consolidate their informati
 
 UC1: Add Fuel Log & View Fuel Summary
 * FR1: [Fuel Log Entry](https://github.com/inkmast3r/CS690M8/issues/1) | Priority: High
+
 Reason: 
 
 * FR2: [Persistent Fuel Storage](https://github.com/inkmast3r/CS690M8/issues/2) | Priority: High
+
 Reason:
 
 * FR3: [Total Fuel Cost Calculation](https://github.com/inkmast3r/CS690M8/issues/3) | Priority: High
+
 Reason:
 
 * FR4: [Total Gallons Calculation](https://github.com/inkmast3r/CS690M8/issues/4) | Priority: High
+
 Reason:
 
 * FR5: [MPG Calculation](https://github.com/inkmast3r/CS690M8/issues/5) | Priority: High
 
+Reason:
+
 * FR6: [Fuel Input Validation](https://github.com/inkmast3r/CS690M8/issues/6) | Priority: Medium
+
 Reason:
 
 * NFR1: [Fast Fuel Summary Response](https://github.com/inkmast3r/CS690M8/issues/7) | Priority: High
+
 Reason:
 
 * NFR2: [Reliable Data Persistence](https://github.com/inkmast3r/CS690M8/issues/8) | Priority: High
+
 Reason:
 
 * NFR3: [Input Error Handling](https://github.com/inkmast3r/CS690M8/issues/9) | Priority: Medium
+
 Reason:
 
 * NFR4: [Clear Console Prompts](https://github.com/inkmast3r/CS690M8/issues/10) | Priority: Low
+
 Reason:
 ***
 UC2: Add Maintenance Record & Check Reminders
 * FE7: [Maintenance Record Entry](https://github.com/inkmast3r/CS690M8/issues/11) | Priority:
+
 Reason:
 
 * FE8: [Next Due Mileage Calculation](https://github.com/inkmast3r/CS690M8/issues/12) | Priority:
+
 Reason:
 
 * FE9: [Overdue Maintenance Alert](https://github.com/inkmast3r/CS690M8/issues/13) | Priority:
+
 Reason:
 
 * FE10: [Due Soon Maintenance Alert](https://github.com/inkmast3r/CS690M8/issues/14) | Priority:
+
 Reason:
 
 * FE11: [Multiple Maintenance Records](https://github.com/inkmast3r/CS690M8/issues/15) | Priority:
+
 Reason: 
 
 * NFR5: [Accurate Mileage Logic](https://github.com/inkmast3r/CS690M8/issues/16) | Priority:
+
 Reason: 
 
 * NFR6: [Easy Maintenance Input](https://github.com/inkmast3r/CS690M8/issues/17) | Priority:
+
 Reason:
 
 * NFR7: [Fast Reminder Check](https://github.com/inkmast3r/CS690M8/issues/18) | Priority:
+
 Reason:
+***
 UC3: Log and View Vehicle Issues
 * FR12: [Issue Logging](https://github.com/inkmast3r/CS690M8/issues/19) | Priority:
+
 Reason:
 
 * FR13: [Automatic Issue Date](https://github.com/inkmast3r/CS690M8/issues/20) | Priority:
+
 Reason:
 
 * FR14: [Issue Viewing](https://github.com/inkmast3r/CS690M8/issues/21) | Priority:
+
 Reason:
 
 * NFR8: [Issue Data Retention](https://github.com/inkmast3r/CS690M8/issues/22) | Priority:
+
 Reason:
 
 * NFR9: [Chronological Issue Display](https://github.com/inkmast3r/CS690M8/issues/23) | Priority:
+
 Reason:
 ***
 UC4: Set and Check Insurance Information
 * FR15: [Insurance Provider Entry](https://github.com/inkmast3r/CS690M8/issues/24) | Priority:
+
 Reason:
 
 * FR16: [Insurance Renewal Date Entry](https://github.com/inkmast3r/CS690M8/issues/25) | Priority:
+
 Reason:
 
 * FR17: [Renewal Date Calculation](https://github.com/inkmast3r/CS690M8/issues/26) | Priority:
+
 Reason:
 
 * FR18: [Overdue Insurance Alert](https://github.com/inkmast3r/CS690M8/issues/27) | Priority:
+
 Reason:
 
 * FR19: [Upcoming Renewal Alert](https://github.com/inkmast3r/CS690M8/issues/28) | Priority:
+
 Reason:
 
 * NFR10: [Accurate Date Calculation](https://github.com/inkmast3r/CS690M8/issues/29) | Priority:
+
 Reason:
 
 * NFR11: [Secure Insurance Storage](https://github.com/inkmast3r/CS690M8/issues/30) | Priority:
+
 Reason:
 
 * NFR12: [Fast Insurance Status Check](https://github.com/inkmast3r/CS690M8/issues/31) | Priority:
+
 Reason:
 ***
 UC5: Navigation and Record Management
 * FR20: [Menu Navigation](https://github.com/inkmast3r/CS690M8/issues/32) | Priority:
+
 Reason:
 
 * FR21: [Execute Selected Action](https://github.com/inkmast3r/CS690M8/issues/33) | Priority:
+
 Reason:
 
 * FR22: [Edit/Delete Records](https://github.com/inkmast3r/CS690M8/issues/34) | Priority:
+
 Reason:
 
 * FR23: [Save & Exit](https://github.com/inkmast3r/CS690M8/issues/35) | Priority:
+
 Reason:
 
 * NFR13: [Responsive Interface](https://github.com/inkmast3r/CS690M8/issues/36) | Priority:
+
 Reason:
 
 * NFR14: [Data Integrity](https://github.com/inkmast3r/CS690M8/issues/37) | Priority:
+
 Reason:
 
 * NFR15: [Error Handling](https://github.com/inkmast3r/CS690M8/issues/38) | Priority:
+
 Reason:
 
 * NFR16: [Usable Display](https://github.com/inkmast3r/CS690M8/issues/39) | Priority:
+
 Reason:
 
 # Constraints

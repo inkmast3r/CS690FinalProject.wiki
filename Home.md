@@ -29,6 +29,7 @@ As Daniel winds down for the day, he thinks about how much he relies on his car 
 
 The Car Care Tracker application will allow users to consolidate their information on the various components of owning a vehicle into one centralized location. The application includes features that enable users to monitor fuel consumption, track maintenance services, identify problems with their vehicles, and find out when their vehicle insurance needs to be renewed. Timely reminders, organized record management, and all data securely stored will allow users to decrease their likelihood of experiencing unexpected expenses, falling behind on service schedules, and being prepared to renew their vehicle insurance. Additionally, users will have access to all of their vehicle's data regardless of whether they've been in the application previously, so that they can reference this data when they need to.
 
+# Prioritization
 # Use Cases
 
 UC1: Add Fuel Log & View Fuel Summary

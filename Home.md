@@ -35,41 +35,23 @@ The Car Care Tracker application will allow users to consolidate their informati
 UC1: Add Fuel Log & View Fuel Summary
 * FR1: [Fuel Log Entry](https://github.com/inkmast3r/CS690M8/issues/1) |  Priority: High  | Reason: A core feature needed to track fuel costs
 
-* FR2: [Persistent Fuel Storage](https://github.com/inkmast3r/CS690M8/issues/2)
-  * Priority: High
-  * Reason: Unable to track data from previous sessions without saving data.
+* FR2: [Persistent Fuel Storage](https://github.com/inkmast3r/CS690M8/issues/2) | Priority: High | Reason: Unable to track data from previous sessions without saving data.
 
-* FR3: [Total Fuel Cost Calculation](https://github.com/inkmast3r/CS690M8/issues/3)
-  * Priority: High
-  * Reason: The main reason for using the system is to determine costs to operate a vehicle.
+* FR3: [Total Fuel Cost Calculation](https://github.com/inkmast3r/CS690M8/issues/3) | Priority: High | Reason: The main reason for using the system is to determine costs to operate a vehicle.
 
-* FR4: [Total Gallons Calculation](https://github.com/inkmast3r/CS690M8/issues/4)
-  * Priority: High
-  * Reason: Required for understanding fuel usage and determining MPG.
+* FR4: [Total Gallons Calculation](https://github.com/inkmast3r/CS690M8/issues/4) | Priority: High | Reason: Required for understanding fuel usage and determining MPG.
 
-* FR5: [MPG Calculation](https://github.com/inkmast3r/CS690M8/issues/5)
-  * Priority: High
-  * Reason: A key measurement for determining fuel efficiency and fuel costs.
+* FR5: [MPG Calculation](https://github.com/inkmast3r/CS690M8/issues/5) | Priority: High | Reason: A key measurement for determining fuel efficiency and fuel costs.
 
-* FR6: [Fuel Input Validation](https://github.com/inkmast3r/CS690M8/issues/6)
-  * Priority: Medium
-  * Reason: Very important for accuracy of data, although the system would still function properly without advanced validation.
+* FR6: [Fuel Input Validation](https://github.com/inkmast3r/CS690M8/issues/6) | Priority: Medium | Reason: Very important for accuracy of data, although the system would still function properly without advanced validation.
 
-* NFR1: [Fast Fuel Summary Response](https://github.com/inkmast3r/CS690M8/issues/7)
-  * Priority: High
-  * Reason: Users will expect to see a response right away when viewing their summary.
+* NFR1: [Fast Fuel Summary Response](https://github.com/inkmast3r/CS690M8/issues/7) | Priority: High | Reason: Users will expect to see a response right away when viewing their summary.
 
-* NFR2: [Reliable Data Persistence](https://github.com/inkmast3r/CS690M8/issues/8)
-  * Priority: High
-  * Reason: Essential for ongoing reliable long-term tracking.
+* NFR2: [Reliable Data Persistence](https://github.com/inkmast3r/CS690M8/issues/8) | Priority: High | Reason: Essential for ongoing reliable long-term tracking.
 
-* NFR3: [Input Error Handling](https://github.com/inkmast3r/CS690M8/issues/9)
-  * Priority: Medium
-  * Reason: Prevents the application from crashing, but will not affect calculations.
+* NFR3: [Input Error Handling](https://github.com/inkmast3r/CS690M8/issues/9) | Priority: Medium | Reason: Prevents the application from crashing, but will not affect calculations.
 
-* NFR4: [Clear Console Prompts](https://github.com/inkmast3r/CS690M8/issues/10)
-  * Priority: Low
-  * Reason: Will help the user, but will have no impact on core functionality.
+* NFR4: [Clear Console Prompts](https://github.com/inkmast3r/CS690M8/issues/10) | Priority: Low | Reason: Will help the user, but will have no impact on core functionality.
 ***
 UC2: Add Maintenance Record & Check Reminders
 * FE7: [Maintenance Record Entry](https://github.com/inkmast3r/CS690M8/issues/11)

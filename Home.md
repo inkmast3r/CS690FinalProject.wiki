@@ -32,7 +32,7 @@ The Car Care Tracker application will allow users to consolidate their informati
 # Use Cases
 
 UC1: Add Fuel Log & View Fuel Summary
-* FR1: [Fuel Log Entry](https://github.com/inkmast3r/CS690M8/issues/1) | Priority: High | Reason: A core feature needed to track fuel costs
+* FR1: [Fuel Log Entry](https://github.com/inkmast3r/CS690M8/issues/1) |  Priority: High  | Reason: A core feature needed to track fuel costs
 
 * FR2: [Persistent Fuel Storage](https://github.com/inkmast3r/CS690M8/issues/2)
   * Priority: High
@@ -194,16 +194,6 @@ UC5: Navigation and Record Management
 * The UI will be console-based.
 
 * Uses dotnet latest version (10 currently)
-
-* Technological Limitation: The system will have to be constructed using Python version 3.x and will operate in a console application environment.
-
-* Data Storage Limitation: The system will need to keep file-based data locally in a JSON file and not in any online database or cloud.
-
-* Limitations on User Functionality: The system only allows 1 (one) user profile to be active at any one time.
-
-* Network Access Limitations: The system needs to work without the availability of the Internet connection.
-
-* Resources Limitation: The application must work efficiently on typical home computers or PC-type machines without requiring any high-level hardware requirements.
 
 # Prototype
 [Navigate to Prototype](https://github.com/inkmast3r/CS690M8/wiki/Prototype)

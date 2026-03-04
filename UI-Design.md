@@ -2,12 +2,12 @@
 
 * Driver
   * Select Option:
-*** 1. Add Fuel Log
-*** 2. Add Maintenance Record
-*** 3. Log Vehicle Issue
-*** 4. View Reports
-*** 5. Check Insurance Status
-*** 6. Exit
+   * 1. Add Fuel Log
+   * 2. Add Maintenance Record
+   * 3. Log Vehicle Issue
+   * 4. View Reports
+   * 5. Check Insurance Status
+   * 6. Exit
 
 ** Enter Fuel Log
 *** Enter date: MM/DD/YYYY

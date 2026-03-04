@@ -1,7 +1,7 @@
 * Select Mode > Driver OR Manager
 
 * Driver
-* * Select Option:
+  * Select Option:
 *** 1. Add Fuel Log
 *** 2. Add Maintenance Record
 *** 3. Log Vehicle Issue

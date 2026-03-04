@@ -19,17 +19,17 @@ Select Mode > Driver OR Manager
     * Return to Driver Menu
 
   * Enter Maintenance Record
-    * Enter service type: Oil Change
+    * Enter service type:
     * Enter service date: MM/DD/YYYY
-    * Enter mileage at service: 52000
-    * Enter service interval (miles): 5000
+    * Enter mileage at service:
+    * Enter service interval (miles):
     * Save data
     * Check if overdue or due soon
     * Display reminder status
     * Return to Driver Menu
 
   * Log Vehicle Issue
-    * Enter issue description: Brake noise
+    * Enter issue description: 
     * System auto-generates current date
     * Save issue
     * Display confirmation

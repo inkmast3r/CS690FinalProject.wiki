@@ -57,11 +57,11 @@ Select Mode > Driver OR Manager
 
   * Manager
    * Select Option:
-    * View All Records
-    * Edit Record
-    * Delete Record
-    * View Reports
-    * Exit
+     * View All Records
+     * Edit Record
+     * Delete Record
+     * View Reports
+     * Exit
 
    * View Records
     * Select Record Type:

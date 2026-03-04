@@ -75,11 +75,11 @@ Select Mode > Driver OR Manager
           * EDIT
           * DELETE
           * RETURN
-       * If EDIT:
-       * Modify fields
-       * Save changes
+      * If EDIT:
+        * Modify fields
+        * Save changes
       * If DELETE:
-       * Confirm deletion (YES/NO)
+        * Confirm deletion (YES/NO)
       * Return to Manager Menu
 
     * Enter END or CONTINUE

@@ -72,9 +72,9 @@ Select Mode > Driver OR Manager
     * Display records list
     * Select record ID
       * Choose:
-            * EDIT
-            * DELETE
-            * RETURN
+         * EDIT
+         * DELETE
+         * RETURN
       * If EDIT:
         * Modify fields
         * Save changes

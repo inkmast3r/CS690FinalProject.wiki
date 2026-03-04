@@ -55,7 +55,7 @@ Select Mode > Driver OR Manager
       * OVERDUE
     * Return to Driver Menu
 
-  * Manager
+* Manager
    * Select Option:
      * View All Records
      * Edit Record

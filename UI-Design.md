@@ -63,7 +63,7 @@ Select Mode > Driver OR Manager
      * View Reports
      * Exit
 
-   * View Records
+  * View Records
     * Select Record Type:
      * Fuel
      * Maintenance

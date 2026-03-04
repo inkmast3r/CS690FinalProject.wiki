@@ -50,9 +50,9 @@ Select Mode > Driver OR Manager
     * Save insurance info
     * Calculate days until expiration
     * Display:
-     * ACTIVE
-     * DUE SOON
-     * OVERDUE
+      * ACTIVE
+      * DUE SOON
+      * OVERDUE
     * Return to Driver Menu
 
   * Manager

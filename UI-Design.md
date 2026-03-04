@@ -1,6 +1,6 @@
 Select Mode > Driver OR Manager
 
-* Driver
+* Driver:
   * Select Option:
     * 1. Add Fuel Log
     * 2. Add Maintenance Record
@@ -55,7 +55,7 @@ Select Mode > Driver OR Manager
       * OVERDUE
     * Return to Driver Menu
 
-* Manager
+* Manager:
    * Select Option:
      * View All Records
      * Edit Record

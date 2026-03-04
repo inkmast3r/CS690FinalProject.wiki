@@ -1,4 +1,4 @@
-* Select Mode > Driver OR Manager
+Select Mode > Driver OR Manager
 
 * Driver
   * Select Option:

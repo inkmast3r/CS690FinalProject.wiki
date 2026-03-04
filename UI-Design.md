@@ -83,5 +83,5 @@ Select Mode > Driver OR Manager
     * Return to Manager Menu
 
     * Enter END or CONTINUE
-     * END → Return to Main Menu
-     * CONTINUE → Prompt for next entry
+      * END → Return to Main Menu
+      * CONTINUE → Prompt for next entry

@@ -71,10 +71,10 @@ Select Mode > Driver OR Manager
      * Insurance
     * Display records list
     * Select record ID
-    * Choose:
-          * EDIT
-          * DELETE
-          * RETURN
+      * Choose:
+            * EDIT
+            * DELETE
+            * RETURN
       * If EDIT:
         * Modify fields
         * Save changes

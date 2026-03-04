@@ -11,9 +11,9 @@ Select Mode > Driver OR Manager
 
   * Enter Fuel Log
     * Enter date: MM/DD/YYYY
-    * Enter mileage: 52000
-    * Enter gallons: 12.4
-    * Enter total cost: 38.75
+    * Enter mileage: 
+    * Enter gallons: 
+    * Enter total cost:
     * Save data
     * Display updated fuel summary
     * Return to Driver Menu

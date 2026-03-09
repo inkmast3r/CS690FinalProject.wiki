@@ -5,3 +5,6 @@ You can follow the steps in the [deployment document](https://) to run it in you
 
 ### Usage
 <img width="250" height="150" alt="image" src="https://github.com/user-attachments/assets/a4410ec7-bd9e-41f7-9c00-d23fa4dab196" />
+<img width="250" height="150" alt="image" src="https://github.com/user-attachments/assets/b8882500-a5e0-4205-a582-f514fbae95ce" />
+
+

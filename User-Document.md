@@ -12,7 +12,7 @@ You can follow the steps in the [deployment document](https://) to run it in you
 <img width="250" height="200" alt="image" src="https://github.com/user-attachments/assets/1d494fa0-5143-418a-863e-108794adbdf5" />
 
 <img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/27df4e1a-08d2-4cae-8d89-3b1abe3db1fe" />
-<img width="300" height="175" alt="image" src="https://github.com/user-attachments/assets/d66243e9-38a7-48ef-8967-4606dbc01feb" />
+<img width="350" height="175" alt="image" src="https://github.com/user-attachments/assets/d66243e9-38a7-48ef-8967-4606dbc01feb" />
 <img width="300" height="175" alt="image" src="https://github.com/user-attachments/assets/59a019fb-64ce-41ce-9aa9-e63b0a50bebf" />
 <img width="300" height="175" alt="image" src="https://github.com/user-attachments/assets/0020ba57-679d-460b-be2a-52e0da0a0f0c" />
 <img width="300" height="175" alt="image" src="https://github.com/user-attachments/assets/260be006-f11d-412a-a430-7d5a78caa7c8" />

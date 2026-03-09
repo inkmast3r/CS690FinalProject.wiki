@@ -11,6 +11,19 @@ You can follow the steps in the [deployment document](https://) to run it in you
 <img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/b3b2703f-99e9-4acd-ae53-e91908d8e3e9" />
 <img width="250" height="200" alt="image" src="https://github.com/user-attachments/assets/1d494fa0-5143-418a-863e-108794adbdf5" />
 
+<img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/27df4e1a-08d2-4cae-8d89-3b1abe3db1fe" />
+<img width="1117" height="406" alt="image" src="https://github.com/user-attachments/assets/d66243e9-38a7-48ef-8967-4606dbc01feb" />
+<img width="1142" height="461" alt="image" src="https://github.com/user-attachments/assets/59a019fb-64ce-41ce-9aa9-e63b0a50bebf" />
+<img width="1167" height="512" alt="image" src="https://github.com/user-attachments/assets/0020ba57-679d-460b-be2a-52e0da0a0f0c" />
+<img width="1112" height="548" alt="image" src="https://github.com/user-attachments/assets/260be006-f11d-412a-a430-7d5a78caa7c8" />
+<img width="818" height="424" alt="image" src="https://github.com/user-attachments/assets/0d7e9929-f4e5-40a1-a14c-d5269def790b" />
+<img width="759" height="525" alt="image" src="https://github.com/user-attachments/assets/2128b385-0937-4771-8dec-cd7c395cc5cc" />
+<img width="769" height="519" alt="image" src="https://github.com/user-attachments/assets/054f9123-131d-42fb-913f-ff6f4d9e03cf" />
+<img width="715" height="379" alt="image" src="https://github.com/user-attachments/assets/021c3dcf-2a23-471c-ae53-a68ca790ea11" />
+
+
+
+
 
 
 

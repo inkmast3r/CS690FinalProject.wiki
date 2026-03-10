@@ -33,7 +33,7 @@ You can follow the steps in the [deployment document](https://) to run it in you
   * <img width="250" height="200" alt="image" src="https://github.com/user-attachments/assets/1d494fa0-5143-418a-863e-108794adbdf5" />
 
 
-You’ve added and saved your first record!
+### You’ve added and saved your first record!
 
 
 * To add a maintenance log, select option 3 on the main menu.

@@ -7,51 +7,65 @@ You can follow the steps in the [deployment document](https://) to run it in you
 A menu will show with options to add a log or view a log. Please select add if no previous logs have been created. 
 <img width="250" height="130" alt="image" src="https://github.com/user-attachments/assets/a4410ec7-bd9e-41f7-9c00-d23fa4dab196" />
 
-###
+
 <img width="250" height="130" alt="image" src="https://github.com/user-attachments/assets/b8882500-a5e0-4205-a582-f514fbae95ce" />
 When selecting to add a fuel log, you are prompted to insert the date of the fuel fill. Fill in the date with the format exactly as the prompter is requesting. 
 
-###
+
 <img width="250" height="130" alt="image" src="https://github.com/user-attachments/assets/d93ce5ac-4558-444b-a85e-6859d21eab8a" />
 Next, you are prompted to insert the amount of gallons filled. Fill in the amount with only integers. No decimals or other characters.
+
 
 <img width="230" height="155" alt="image" src="https://github.com/user-attachments/assets/4908625b-18ef-4b33-b778-3f5d693b18c4" />
 The next prompt is the cost of the gallons of gas filled. Fill in the amount with only integers. No dollar sign, decimals or other characters.
 
+
 <img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/b3b2703f-99e9-4acd-ae53-e91908d8e3e9" />
 Current mileage is needed to calculate the miles per gallon of the vehicle. Please fill in the vehicle’s current mileage with only integers. No commas, decimals or other characters.
+
 
 <img width="250" height="200" alt="image" src="https://github.com/user-attachments/assets/1d494fa0-5143-418a-863e-108794adbdf5" />
 Once complete, the log is added but you will need to save it to reflect in the records. Save and exit by inputting 5 when prompted on the main menu.
 
+
 You’ve added and saved your first record!
+
 
 <img width="250" height="150" alt="image" src="https://github.com/user-attachments/assets/032dd90a-3cc6-4908-88b4-fdb1b4198588" />
 To add a maintenance log, select option 3 on the main menu.
 
+
 <img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/27df4e1a-08d2-4cae-8d89-3b1abe3db1fe" />
 Type in the completed service on the next prompt.
+
 
 <img width="330" height="155" alt="image" src="https://github.com/user-attachments/assets/d66243e9-38a7-48ef-8967-4606dbc01feb" />
 You will then be prompted to add the date of the completed service. Input the date with the format exactly as the prompter is requesting.
 
+
 <img width="300" height="155" alt="image" src="https://github.com/user-attachments/assets/59a019fb-64ce-41ce-9aa9-e63b0a50bebf" />
 From there, the current mileage is needed to calculate when the next service needs to be completed. Please fill in the amount with only integers. No decimals or other characters.
+
 
 <img width="300" height="155" alt="image" src="https://github.com/user-attachments/assets/0020ba57-679d-460b-be2a-52e0da0a0f0c" />
 The next prompt is also used to calculate the next service for a reminder when it’s due. Please fill out the service interval date based on how many miles need to pass before the next service is required. For example, oil changes should occur every 3,000 miles. Only use integers. No commas, decimals, or other characters. 
 
+
 <img width="300" height="155" alt="image" src="https://github.com/user-attachments/assets/260be006-f11d-412a-a430-7d5a78caa7c8" />
 Once complete, the log is added but you will need to save it to reflect in the records. Save and exit by inputting 5 when prompted on the main menu.
+
 
 <img width="300" height="155" alt="image" src="https://github.com/user-attachments/assets/0d7e9929-f4e5-40a1-a14c-d5269def790b" />
 You’ve now created and saved 2 records you can refer to when unsure of upcoming maintenance services or last fuel filling. 
 
+
 <img width="300" height="175" alt="image" src="https://github.com/user-attachments/assets/2128b385-0937-4771-8dec-cd7c395cc5cc" />
 You can now view your fuel records by selecting option 2 on the main menu. This displays your total fuel cost, the gallons used, and the estimated miles per gallon amongst all of your logs.
 
+
 <img width="300" height="175" alt="image" src="https://github.com/user-attachments/assets/054f9123-131d-42fb-913f-ff6f4d9e03cf" />
 You can also view your maintenance records by selecting option 4 on the main menu. This will show your maintenance reminder based on your current mileage. Please input your current mileage to show any reminders for services. 
+
 
 <img width="300" height="155" alt="image" src="https://github.com/user-attachments/assets/021c3dcf-2a23-471c-ae53-a68ca790ea11" />
 Lastly, once complete with changes and reviewing, save and exit the application to continue using later. 

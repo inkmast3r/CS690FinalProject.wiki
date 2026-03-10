@@ -9,11 +9,11 @@ You can follow the steps in the [deployment document](https://) to run it in you
 
 
 <img width="250" height="130" alt="image" src="https://github.com/user-attachments/assets/b8882500-a5e0-4205-a582-f514fbae95ce" />
-When selecting to add a fuel log, you are prompted to insert the date of the fuel fill. Fill in the date with the format exactly as the prompter is requesting.
+* When selecting to add a fuel log, you are prompted to insert the date of the fuel fill. Fill in the date with the format exactly as the prompter is requesting.
 
 
 <img width="250" height="130" alt="image" src="https://github.com/user-attachments/assets/d93ce5ac-4558-444b-a85e-6859d21eab8a" />
-Next, you are prompted to insert the amount of gallons filled. Fill in the amount with only integers. No decimals or other characters.
+* Next, you are prompted to insert the amount of gallons filled. Fill in the amount with only integers. No decimals or other characters.
 
 
 <img width="230" height="155" alt="image" src="https://github.com/user-attachments/assets/4908625b-18ef-4b33-b778-3f5d693b18c4" />

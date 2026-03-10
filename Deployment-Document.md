@@ -2,7 +2,7 @@ This document is for a semi-technical person to run and maintain the application
 
 ### Download the executable
 * Go to the latest release:
-  * [https://](https://github.com/inkmast3r/CS690M8/releases/tag/v1.0.0)
+  * [v1.0.0](https://github.com/inkmast3r/CS690M8/releases/tag/v1.0.0)
 * Download the executable called CarCareTracker.zip
 * Unzip it in your local
 

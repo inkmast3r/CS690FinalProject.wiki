@@ -7,10 +7,10 @@ Select Mode > Driver OR Manager
     * 3. Log Vehicle Issue
     * 4. View Reports
     * 5. Check Insurance Status
-    * 6. Exit
+    * 6. Save & Exit
 
   * Enter Fuel Log
-    * Enter date: MM/DD/YYYY
+    * Enter date: YYYY/MM/DD
     * Enter mileage: 
     * Enter gallons: 
     * Enter total cost:
@@ -20,7 +20,7 @@ Select Mode > Driver OR Manager
 
   * Enter Maintenance Record
     * Enter service type:
-    * Enter service date: MM/DD/YYYY
+    * Enter service date: YYYY/MM/DD
     * Enter mileage at service:
     * Enter service interval (miles):
     * Save data

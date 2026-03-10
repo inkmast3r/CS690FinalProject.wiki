@@ -5,7 +5,7 @@ This document is about how to replicate the development environment for this pro
 * Install Git from the official page Git [GIT](https://git-scm.com/) or through packages in your linux distro
 ### Clone the repository in your local
 * Run the following command to clone it in your local
-  * `git clone https://`
+  * `git clone https://github.com/inkmast3r/CS690M8.wiki.git`
 ### Testing
 * CD into the solution folder
   * `cd CarCareTracker`

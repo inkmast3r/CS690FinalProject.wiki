@@ -56,7 +56,7 @@ You can follow the steps in the [deployment document](https://) to run it in you
 
 * The next prompt is also used to calculate the next service for a reminder when it’s due. 
   * Please fill out the service interval date based on how many miles need to pass before the next service is required. 
-  * For example, oil changes should occur every 3,000 miles. 
+  * For example, oil changes are recommended every 3,000 miles. 
   * Only use integers. No commas, decimals, or other characters. 
   * <img width="300" height="155" alt="image" src="https://github.com/user-attachments/assets/0020ba57-679d-460b-be2a-52e0da0a0f0c" />
 

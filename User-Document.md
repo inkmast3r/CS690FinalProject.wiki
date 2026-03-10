@@ -1,7 +1,7 @@
 This document is to show how to run and use a running application.
 
 ### Run the application
-You can follow the steps in the [deployment document](https://) to run it in your local.
+You can follow the steps in the [deployment document](https://github.com/inkmast3r/CS690M8/wiki/Deployment-Document) to run it in your local.
 
 ### Usage
 * A menu will show with options to add a log or view a log. 

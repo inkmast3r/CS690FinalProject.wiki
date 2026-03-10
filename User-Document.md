@@ -9,7 +9,7 @@ A menu will show with options to add a log or view a log. Please select add if n
 
 
 <img width="250" height="130" alt="image" src="https://github.com/user-attachments/assets/b8882500-a5e0-4205-a582-f514fbae95ce" />
-When selecting to add a fuel log, you are prompted to insert the date of the fuel fill. Fill in the date with the format exactly as the prompter is requesting. 
+`When selecting to add a fuel log, you are prompted to insert the date of the fuel fill. Fill in the date with the format exactly as the prompter is requesting. `
 
 
 <img width="250" height="130" alt="image" src="https://github.com/user-attachments/assets/d93ce5ac-4558-444b-a85e-6859d21eab8a" />

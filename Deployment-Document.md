@@ -11,4 +11,5 @@ This document is for a semi-technical person to run and maintain the application
 * Install dotnet runtime [.NET Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
 * Go inside the directory you have unzipped
 * Run the following command in terminal
-  * dotnet CarCareTracker.dll
+  * cd CarCareTracker 
+  * dotnet run

@@ -12,5 +12,4 @@ This document is for a semi-technical person to run and maintain the application
 * Go inside the directory you have unzipped
 * Run the following command in terminal
   * cd CarCareTracker 
-  * cd bin/Debug/net10.0
-  * dotnet CarCareTracker.dll
+  * dotnet run

@@ -53,7 +53,7 @@ You can follow the steps in the [deployment document](https://github.com/inkmast
 
 * You will then be prompted to add the date of the completed service. 
   * Input the date with the format exactly as the prompter is requesting.
-  * <img width="330" height="155" alt="image" src="https://github.com/user-attachments/assets/d66243e9-38a7-48ef-8967-4606dbc01feb" />
+  * <img width="400" height="225" alt="image" src="https://github.com/user-attachments/assets/32d56180-b42b-45c5-ba97-91a448f481a1" />
 
 
 * From there, the current mileage is needed to calculate when the next service needs to be completed. 

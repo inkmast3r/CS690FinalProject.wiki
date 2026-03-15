@@ -48,17 +48,17 @@ You can follow the steps in the [deployment document](https://github.com/inkmast
 
 
 * Type in the completed service on the next prompt.
-  * <img width="415" height="300" alt="image" src="https://github.com/user-attachments/assets/74dbc3a5-a676-4e37-9778-2cb53563c855" />
+  * <img width="450" height="300" alt="image" src="https://github.com/user-attachments/assets/74dbc3a5-a676-4e37-9778-2cb53563c855" />
 
 
 * You will then be prompted to add the date of the completed service. 
   * Input the date with the format exactly as the prompter is requesting.
-  * <img width="415" height="300" alt="image" src="https://github.com/user-attachments/assets/32d56180-b42b-45c5-ba97-91a448f481a1" />
+  * <img width="450" height="300" alt="image" src="https://github.com/user-attachments/assets/32d56180-b42b-45c5-ba97-91a448f481a1" />
 
 
 * From there, the current mileage is needed to calculate when the next service needs to be completed. 
   * Please fill in the amount with only integers. No decimals or other characters.
-  * <img width="420" height="300" alt="image" src="https://github.com/user-attachments/assets/da714174-79c2-4587-b3bb-a85ebc5e2590" />
+  * <img width="450" height="300" alt="image" src="https://github.com/user-attachments/assets/da714174-79c2-4587-b3bb-a85ebc5e2590" />
 
 
 * The next prompt is also used to calculate the next service for a reminder when it’s due. 

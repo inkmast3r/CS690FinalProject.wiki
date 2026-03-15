@@ -6,7 +6,7 @@ You can follow the steps in the [deployment document](https://github.com/inkmast
 ### Usage
 * A menu will show with options to add a log or view a log. 
   * Please select add if no previous logs have been created. 
-  * <img width="350" height="200" alt="image" src="https://github.com/user-attachments/assets/ae664b00-7e89-46eb-9d1d-e10e75eb140f" />
+  * <img width="350" height="250" alt="image" src="https://github.com/user-attachments/assets/ae664b00-7e89-46eb-9d1d-e10e75eb140f" />
 
 * When selecting to add a fuel log, you are prompted to insert the date of the fuel fill. 
   * Fill in the date with the format exactly as the prompter is requesting.

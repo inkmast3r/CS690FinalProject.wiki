@@ -10,7 +10,7 @@ You can follow the steps in the [deployment document](https://github.com/inkmast
 
 * When selecting to add a fuel log, you are prompted to insert the date of the fuel fill. 
   * Fill in the date with the format exactly as the prompter is requesting.
-  * <img width="250" height="130" alt="image" src="https://github.com/user-attachments/assets/b8882500-a5e0-4205-a582-f514fbae95ce" />
+  * <img width="350" height="250" alt="image" src="https://github.com/user-attachments/assets/f1695afd-b4e0-489a-b4aa-29ed48a2463f" />
 
 
 * Next, you are prompted to insert the amount of gallons filled. 

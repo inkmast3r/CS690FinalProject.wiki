@@ -27,7 +27,7 @@ You can follow the steps in the [deployment document](https://github.com/inkmast
   * <img width="330" height="290" alt="image" src="https://github.com/user-attachments/assets/1e2a34c2-c302-43c6-9036-27da0b9edbaa" />
 
 * Once complete, the log is added.
-  * <img width="250" height="300" alt="image" src="https://github.com/user-attachments/assets/84def4a4-9add-4d87-adc3-d897724af93b" />
+  * <img width="275" height="300" alt="image" src="https://github.com/user-attachments/assets/84def4a4-9add-4d87-adc3-d897724af93b" />
 
 *  You can now view your fuel log. 
   * View your previous fuel records by inputting 2 when prompted on the main menu.

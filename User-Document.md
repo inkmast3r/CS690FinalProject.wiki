@@ -8,6 +8,7 @@ You can follow the steps in the [deployment document](https://github.com/inkmast
   * Please select add if no previous logs have been created. 
   * <img width="330" height="250" alt="image" src="https://github.com/user-attachments/assets/ae664b00-7e89-46eb-9d1d-e10e75eb140f" />
 
+## FUEL
 * When selecting to add a fuel log, you are prompted to insert the date of the fuel fill. 
   * Fill in the date with the format exactly as the prompter is requesting.
   * <img width="330" height="250" alt="image" src="https://github.com/user-attachments/assets/f1695afd-b4e0-489a-b4aa-29ed48a2463f" />
@@ -42,7 +43,7 @@ You can follow the steps in the [deployment document](https://github.com/inkmast
 ### You’ve added, viewed, and saved your first record!
 
 ***
-
+## MAINTENANCE
 
 * To add a maintenance log, select option 3 on the main menu.
   * <img width="375" height="225" alt="image" src="https://github.com/user-attachments/assets/66c0171a-7edc-4557-ac09-923ad05b8a9b" />
@@ -78,6 +79,14 @@ You can follow the steps in the [deployment document](https://github.com/inkmast
 * You will need to save it to reflect in the output records.
   * Save and exit by inputting 9 when prompted on the main menu.
   * <img width="330" height="250" alt="image" src="https://github.com/user-attachments/assets/73581822-8e1e-4165-925d-fa52a5666902" />
+
+
+***
+## ISSUES
+
+
+***
+## INSURANCE
 
 
 ### You’ve now created and saved multiple records you can refer to when unsure of last fuel fill, upcoming maintenance services, any issues, and insurance renewal reminders.

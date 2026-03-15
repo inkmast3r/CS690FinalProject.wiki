@@ -44,11 +44,11 @@ You can follow the steps in the [deployment document](https://github.com/inkmast
 
 
 * To add a maintenance log, select option 3 on the main menu.
-  * <img width="375" height="250" alt="image" src="https://github.com/user-attachments/assets/66c0171a-7edc-4557-ac09-923ad05b8a9b" />
+  * <img width="375" height="225" alt="image" src="https://github.com/user-attachments/assets/66c0171a-7edc-4557-ac09-923ad05b8a9b" />
 
 
 * Type in the completed service on the next prompt.
-  * <img width="390" height="250" alt="image" src="https://github.com/user-attachments/assets/74dbc3a5-a676-4e37-9778-2cb53563c855" />
+  * <img width="390" height="225" alt="image" src="https://github.com/user-attachments/assets/74dbc3a5-a676-4e37-9778-2cb53563c855" />
 
 
 * You will then be prompted to add the date of the completed service. 

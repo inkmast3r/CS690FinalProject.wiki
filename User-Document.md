@@ -31,6 +31,7 @@ You can follow the steps in the [deployment document](https://github.com/inkmast
 
 *  You can now view your fuel log. 
   * View your previous fuel records by inputting 2 when prompted on the main menu.
+  * This displays your total fuel cost, the gallons used, and the estimated miles per gallon amongst all of your logs.
   * <img width="330" height="300" alt="image" src="https://github.com/user-attachments/assets/05a485d2-d3db-42ca-bc66-8a3e7150005c" />
 
 * You will need to save it to reflect in the output records.
@@ -61,34 +62,30 @@ You can follow the steps in the [deployment document](https://github.com/inkmast
   * <img width="450" height="300" alt="image" src="https://github.com/user-attachments/assets/da714174-79c2-4587-b3bb-a85ebc5e2590" />
 
 
-* The next prompt is also used to calculate the next service for a reminder when it’s due. 
+* The interval mileage prompt is also used to calculate the next service for a reminder when it’s due. 
   * Please fill out the service interval date based on how many miles need to pass before the next service is required. 
   * For example, oil changes are recommended every 3,000 miles. 
   * Only use integers. No commas, decimals, or other characters. 
-  * <img width="300" height="155" alt="image" src="https://github.com/user-attachments/assets/0020ba57-679d-460b-be2a-52e0da0a0f0c" />
+  * <img width="450" height="300" alt="image" src="https://github.com/user-attachments/assets/b63c7c0b-e47c-4ded-bedd-7d4691ddf3b3" />
 
 
-* Once complete, the log is added but you will need to save it to reflect in the records. 
-  * Save and exit by inputting 5 when prompted on the main menu.
-  * <img width="300" height="155" alt="image" src="https://github.com/user-attachments/assets/260be006-f11d-412a-a430-7d5a78caa7c8" />
+*  Once complete, the record is added and you can view your maintenance reminders. 
+  * View your maintenance reminders by inputting 4 when prompted on the main menu.
+  * Then input your current mileage as requested by the prompter to check for reminders.
+  * <img width="300" height="290" alt="image" src="https://github.com/user-attachments/assets/eeefdf52-a38a-4e9f-b950-1012eeb3a4e9" />
 
 
-* You’ve now created and saved 2 records you can refer to when unsure of upcoming maintenance services or last fuel filling.
-  * <img width="300" height="155" alt="image" src="https://github.com/user-attachments/assets/0d7e9929-f4e5-40a1-a14c-d5269def790b" /> 
+* You will need to save it to reflect in the output records.
+  * Save and exit by inputting 9 when prompted on the main menu.
+  * <img width="330" height="250" alt="image" src="https://github.com/user-attachments/assets/73581822-8e1e-4165-925d-fa52a5666902" />
 
 
-* You can now view your fuel records by selecting option 2 on the main menu. 
-  * This displays your total fuel cost, the gallons used, and the estimated miles per gallon amongst all of your logs.
-  * <img width="300" height="175" alt="image" src="https://github.com/user-attachments/assets/2128b385-0937-4771-8dec-cd7c395cc5cc" />
-
-
-* You can also view your maintenance records by selecting option 4 on the main menu. 
-  * This will show your maintenance reminder based on your current mileage. Please input your current mileage to show any reminders for services. 
-  * <img width="300" height="175" alt="image" src="https://github.com/user-attachments/assets/054f9123-131d-42fb-913f-ff6f4d9e03cf" />
+### You’ve now created and saved multiple records you can refer to when unsure of last fuel fill, upcoming maintenance services, any issues, and insurance renewal reminders.
 
 
 * Lastly, once complete with changes and reviewing, save and exit the application to continue using later. 
-  * <img width="300" height="155" alt="image" src="https://github.com/user-attachments/assets/021c3dcf-2a23-471c-ae53-a68ca790ea11" />
+  * Input `9`
+  * <img width="330" height="250" alt="image" src="https://github.com/user-attachments/assets/73581822-8e1e-4165-925d-fa52a5666902" />
 
 
 

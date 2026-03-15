@@ -48,7 +48,7 @@ You can follow the steps in the [deployment document](https://github.com/inkmast
 
 
 * Type in the completed service on the next prompt.
-  * <img width="390" height="225" alt="image" src="https://github.com/user-attachments/assets/74dbc3a5-a676-4e37-9778-2cb53563c855" />
+  * <img width="415" height="250" alt="image" src="https://github.com/user-attachments/assets/74dbc3a5-a676-4e37-9778-2cb53563c855" />
 
 
 * You will then be prompted to add the date of the completed service. 

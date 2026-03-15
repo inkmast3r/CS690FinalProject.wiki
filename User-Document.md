@@ -58,7 +58,7 @@ You can follow the steps in the [deployment document](https://github.com/inkmast
 
 * From there, the current mileage is needed to calculate when the next service needs to be completed. 
   * Please fill in the amount with only integers. No decimals or other characters.
-  * <img width="300" height="155" alt="image" src="https://github.com/user-attachments/assets/59a019fb-64ce-41ce-9aa9-e63b0a50bebf" />
+  * <img width="420" height="250" alt="image" src="https://github.com/user-attachments/assets/da714174-79c2-4587-b3bb-a85ebc5e2590" />
 
 
 * The next prompt is also used to calculate the next service for a reminder when it’s due. 

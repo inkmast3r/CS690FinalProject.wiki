@@ -26,13 +26,19 @@ You can follow the steps in the [deployment document](https://github.com/inkmast
   * Please fill in the vehicle’s current mileage with only integers. No commas, decimals or other characters.
   * <img width="330" height="290" alt="image" src="https://github.com/user-attachments/assets/1e2a34c2-c302-43c6-9036-27da0b9edbaa" />
 
+* Once complete, the log is added.
+  * <img width="330" height="250" alt="image" src="https://github.com/user-attachments/assets/84def4a4-9add-4d87-adc3-d897724af93b" />
 
-* Once complete, the log is added but you will need to save it to reflect in the records. 
-  * Save and exit by inputting 5 when prompted on the main menu.
-  * <img width="250" height="200" alt="image" src="https://github.com/user-attachments/assets/1d494fa0-5143-418a-863e-108794adbdf5" />
+*  You can now view your fuel log. 
+  * View your previous fuel records by inputting 2 when prompted on the main menu.
+  * <img width="330" height="300" alt="image" src="https://github.com/user-attachments/assets/05a485d2-d3db-42ca-bc66-8a3e7150005c" />
+
+* You will need to save it to reflect in the output records.
+  * Save and exit by inputting 9 when prompted on the main menu.
+  * <img width="330" height="250" alt="image" src="https://github.com/user-attachments/assets/dd089fae-d39c-45ff-8d2e-3bd84d331037" />
 
 
-### You’ve added and saved your first record!
+### You’ve added, viewed, and saved your first record!
 
 
 * To add a maintenance log, select option 3 on the main menu.

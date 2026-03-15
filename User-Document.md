@@ -38,7 +38,7 @@ You can follow the steps in the [deployment document](https://github.com/inkmast
   * <img width="330" height="250" alt="image" src="https://github.com/user-attachments/assets/dd089fae-d39c-45ff-8d2e-3bd84d331037" />
 
 
-### You’ve added, viewed, and saved your first record!
+## You’ve added, viewed, and saved your first record!
 
 ***
 

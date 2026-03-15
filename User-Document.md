@@ -24,7 +24,7 @@ You can follow the steps in the [deployment document](https://github.com/inkmast
 
 * Current mileage is needed to calculate the miles per gallon of the vehicle. 
   * Please fill in the vehicle’s current mileage with only integers. No commas, decimals or other characters.
-  * <img width="350" height="250" alt="image" src="https://github.com/user-attachments/assets/656fa98f-53b8-43a7-a73b-6f4add799e44" />
+  * <img width="350" height="275" alt="image" src="https://github.com/user-attachments/assets/656fa98f-53b8-43a7-a73b-6f4add799e44" />
 
 
 * Once complete, the log is added but you will need to save it to reflect in the records. 

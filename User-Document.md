@@ -96,14 +96,3 @@ You can follow the steps in the [deployment document](https://github.com/inkmast
   * Input `9`
   * <img width="330" height="250" alt="image" src="https://github.com/user-attachments/assets/73581822-8e1e-4165-925d-fa52a5666902" />
 
-
-
-
-
-
-
-
-
-
-
-***

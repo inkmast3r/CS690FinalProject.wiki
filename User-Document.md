@@ -89,7 +89,7 @@ You can follow the steps in the [deployment document](https://github.com/inkmast
 ## INSURANCE
 
 
-### You’ve now created and saved multiple records you can refer to when unsure of last fuel fill, upcoming maintenance services, any issues, and insurance renewal reminders.
+**You’ve now created and saved multiple records you can refer to when unsure of last fuel fill, upcoming maintenance services, any issues, and insurance renewal reminders.**
 
 
 * Lastly, once complete with changes and reviewing, save and exit the application to continue using later. 

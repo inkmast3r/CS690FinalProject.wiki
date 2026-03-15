@@ -40,7 +40,8 @@ You can follow the steps in the [deployment document](https://github.com/inkmast
 
 ### You’ve added, viewed, and saved your first record!
 
-###
+***
+
 
 * To add a maintenance log, select option 3 on the main menu.
   * <img width="250" height="150" alt="image" src="https://github.com/user-attachments/assets/032dd90a-3cc6-4908-88b4-fdb1b4198588" />
@@ -98,3 +99,5 @@ You can follow the steps in the [deployment document](https://github.com/inkmast
 
 
 
+
+***

@@ -20,8 +20,7 @@ You can follow the steps in the [deployment document](https://github.com/inkmast
 
 * The next prompt is the cost of the gallons of gas filled. 
   * Fill in the amount with only integers. No dollar sign, decimals or other characters.
-  * <img width="230" height="155" alt="image" src="https://github.com/user-attachments/assets/4908625b-18ef-4b33-b778-3f5d693b18c4" />
-
+  * <img width="350" height="250" alt="image" src="https://github.com/user-attachments/assets/677f52d0-0d44-42ff-b535-adaf5d142075" />
 
 * Current mileage is needed to calculate the miles per gallon of the vehicle. 
   * Please fill in the vehicle’s current mileage with only integers. No commas, decimals or other characters.

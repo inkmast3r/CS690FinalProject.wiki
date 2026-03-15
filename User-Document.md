@@ -1,6 +1,6 @@
-This document is to show how to run and use a running application.
+This document is to show how to run and use an application.
 
-### Run the application
+## Run the application
 You can follow the steps in the [deployment document](https://github.com/inkmast3r/CS690M8/wiki/Deployment-Document) to run it in your local.
 
 ## Usage

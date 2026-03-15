@@ -1,14 +1,14 @@
 This document is to show how to run and use a running application.
 
-### Run the application
+## Run the application
 You can follow the steps in the [deployment document](https://github.com/inkmast3r/CS690M8/wiki/Deployment-Document) to run it in your local.
 
-### Usage
+## Usage
 * A menu will show with options to add a log or view a log. 
   * Please select add if no previous logs have been created. 
   * <img width="330" height="250" alt="image" src="https://github.com/user-attachments/assets/ae664b00-7e89-46eb-9d1d-e10e75eb140f" />
 
-## FUEL
+### FUEL
 * When selecting to add a fuel log, you are prompted to insert the date of the fuel fill. 
   * Fill in the date with the format exactly as the prompter is requesting.
   * <img width="330" height="250" alt="image" src="https://github.com/user-attachments/assets/f1695afd-b4e0-489a-b4aa-29ed48a2463f" />
@@ -43,7 +43,7 @@ You can follow the steps in the [deployment document](https://github.com/inkmast
 **You’ve added, viewed, and saved your first record!**
 
 ***
-## MAINTENANCE
+### MAINTENANCE
 
 * To add a maintenance log, select option 3 on the main menu.
   * <img width="375" height="225" alt="image" src="https://github.com/user-attachments/assets/66c0171a-7edc-4557-ac09-923ad05b8a9b" />
@@ -82,11 +82,11 @@ You can follow the steps in the [deployment document](https://github.com/inkmast
 
 
 ***
-## ISSUES
+### ISSUES
 
 
 ***
-## INSURANCE
+### INSURANCE
 
 
 **You’ve now created and saved multiple records you can refer to when unsure of last fuel fill, upcoming maintenance services, any issues, and insurance renewal reminders.**

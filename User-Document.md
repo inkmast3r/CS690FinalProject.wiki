@@ -15,7 +15,7 @@ You can follow the steps in the [deployment document](https://github.com/inkmast
 
 * Next, you are prompted to insert the amount of gallons filled. 
   * Fill in the amount with only integers. No decimals or other characters.
-  * <img width="250" height="130" alt="image" src="https://github.com/user-attachments/assets/d93ce5ac-4558-444b-a85e-6859d21eab8a" />
+  * <img width="350" height="250" alt="image" src="https://github.com/user-attachments/assets/ea907878-57b0-4f28-a57b-d331f54ded44" />
 
 
 * The next prompt is the cost of the gallons of gas filled. 

@@ -103,9 +103,7 @@ UC5: Navigation and Record Management
 
 * FR21: [Execute Selected Action](https://github.com/inkmast3r/CS690M8/issues/33) | `Priority: High` | To ensure functions executed correctly
 
-* FR22: [Edit/Delete Records](https://github.com/inkmast3r/CS690M8/issues/34) | `Priority: High` | To ensure data will remain correct
-
-* FR23: [Save & Exit](https://github.com/inkmast3r/CS690M8/issues/35) | `Priority: High` | To prevent data loss before exiting the application
+* FR22: [Save & Exit](https://github.com/inkmast3r/CS690M8/issues/35) | `Priority: High` | To prevent data loss before exiting the application
 
 * NFR13: [Responsive Interface](https://github.com/inkmast3r/CS690M8/issues/36) | `Priority: High` | Slow performance results in a decreased level of usability
 

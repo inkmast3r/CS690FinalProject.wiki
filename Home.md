@@ -54,15 +54,15 @@ UC1: Add Fuel Log & View Fuel Summary
 * NFR4: [Clear Console Prompts](https://github.com/inkmast3r/CS690M8/issues/10) | `Priority: Low` | Will help the user, but will have no impact on core functionality.
 ***
 UC2: Add Maintenance Record & Check Reminders
-* FE7: [Maintenance Record Entry](https://github.com/inkmast3r/CS690M8/issues/11) | `Priority: High` | This is one of the main functions for keeping track of preventive maintenance.
+* FR7: [Maintenance Record Entry](https://github.com/inkmast3r/CS690M8/issues/11) | `Priority: High` | This is one of the main functions for keeping track of preventive maintenance.
 
-* FE8: [Next Due Mileage Calculation](https://github.com/inkmast3r/CS690M8/issues/12) | `Priority: High` | Needed to calculate schedule for servicing or performing maintenance on equipment.
+* FR8: [Next Due Mileage Calculation](https://github.com/inkmast3r/CS690M8/issues/12) | `Priority: High` | Needed to calculate schedule for servicing or performing maintenance on equipment.
 
-* FE9: [Overdue Maintenance Alert](https://github.com/inkmast3r/CS690M8/issues/13) | `Priority: High` | Important to notify of overdue maintenance to prevent unforeseen expenses and create value.
+* FR9: [Overdue Maintenance Alert](https://github.com/inkmast3r/CS690M8/issues/13) | `Priority: High` | Important to notify of overdue maintenance to prevent unforeseen expenses and create value.
 
-* FE10: [Due Soon Maintenance Alert](https://github.com/inkmast3r/CS690M8/issues/14) | `Priority: Medium` | Provides a helpful warning to user but not a necessity for operation.
+* FR10: [Due Soon Maintenance Alert](https://github.com/inkmast3r/CS690M8/issues/14) | `Priority: Medium` | Provides a helpful warning to user but not a necessity for operation.
 
-* FE11: [Multiple Maintenance Records](https://github.com/inkmast3r/CS690M8/issues/15) | `Priority: Medium` | Adds to usability of application; system still will function if only maintain one record.
+* FR11: [Multiple Maintenance Records](https://github.com/inkmast3r/CS690M8/issues/15) | `Priority: Medium` | Adds to usability of application; system still will function if only maintain one record.
 
 * NFR5: [Accurate Mileage Logic](https://github.com/inkmast3r/CS690M8/issues/16) | `Priority: High` | An incorrect calculation erodes trust in the system.
 

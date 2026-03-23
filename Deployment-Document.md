@@ -2,7 +2,7 @@ This document is for a semi-technical person to run and maintain the application
 
 ### Download the zip
 * Go to the latest release:
-  * [v1.0.0](https://github.com/inkmast3r/CS690FinalProject/releases/tag/v1.0.0)
+  * [v2.0.0](https://github.com/inkmast3r/CS690FinalProject/releases/tag/v2.0.0)
 * Download the zip file
 * Unzip it in your local
 

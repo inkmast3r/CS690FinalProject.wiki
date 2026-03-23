@@ -1,9 +1,9 @@
 This document is for a semi-technical person to run and maintain the application.
 
-### Download the executable
+### Download the zip
 * Go to the latest release:
   * [v1.0.0](https://github.com/inkmast3r/CS690FinalProject/releases/tag/v1.0.0)
-* Download the executable called CS690FinalProject-1.0.0.zip
+* Download the zip file
 * Unzip it in your local
 
 
@@ -11,4 +11,5 @@ This document is for a semi-technical person to run and maintain the application
 * Install dotnet runtime [.NET Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
 * Go inside the directory you have unzipped
 * Run the following command in terminal
-  * `dotnet CarCareTracker.dll`
+  * `cd CarCareTracker`
+  * `dotnet run`
